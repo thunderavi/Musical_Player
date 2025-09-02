@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Playlist Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎶 Music Playlist Manager</h1>
+
+  <div class="controls">
+    <input type="text" id="songName" placeholder="Song name">
+    <input type="text" id="artistName" placeholder="Artist name">
+    <button onclick="addSong()">Add Song</button>
+  </div>
+
+  <div class="search">
+    <input type="text" id="searchBox" placeholder="Search songs or artists..." onkeyup="filterSongs()">
+  </div>
+
+  <ul id="playlist"></ul>
+
+  <div class="actions">
+    <button onclick="shuffleSongs()">🔀 Shuffle</button>
+    <button onclick="playSong()">▶ Play</button>
+    <button onclick="stopSong()">⏹ Stop</button>
+  </div>
+
+  <div class="progress-container">
+    <div id="progressBar"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
